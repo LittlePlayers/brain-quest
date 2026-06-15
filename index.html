@@ -136,6 +136,10 @@
   #confetti{position:fixed; inset:0; pointer-events:none; z-index:50}
 
   footer{text-align:center; margin-top:18px; color:#9ca3af; font-size:12px}
+  /* --- mobile/tablet responsiveness guard --- */
+  html,body{overflow-x:hidden}
+  body>*{max-width:100%}
+  @media (max-width:600px){ .sub,.help{font-size:.84rem} }
 </style>
   <link rel="canonical" href="https://littleplayers.github.io/brain-quest/" />
   <meta name="keywords" content="kids games, learning game, Brain Quest, free online game for kids, Little Players, Indian mythology games" />
